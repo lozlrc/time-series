@@ -1,0 +1,43 @@
+{
+  "covariance_parameters": {
+    "cov_type": "identity",
+    "rho": 0.0
+  },
+  "dimensions": {
+    "dx": 20,
+    "dy": 20
+  },
+  "noise_std": 0.05,
+  "population_target_matrix_description": "A",
+  "regime": "homogeneous",
+  "sample_count": 500,
+  "seed": 0,
+  "teacher_singular_values": [
+    1.0,
+    0.9578947368421052,
+    0.9157894736842105,
+    0.8736842105263158,
+    0.8315789473684211,
+    0.7894736842105263,
+    0.7473684210526316,
+    0.7052631578947368,
+    0.6631578947368422,
+    0.6210526315789473,
+    0.5789473684210527,
+    0.5368421052631579,
+    0.49473684210526314,
+    0.4526315789473684,
+    0.41052631578947374,
+    0.368421052631579,
+    0.3263157894736842,
+    0.28421052631578947,
+    0.2421052631578947,
+    0.2
+  ],
+  "true_population_target_description": "Inputs follow x ~ N(0, Sigma_x), outputs follow y = A x + eps with eps independent, mean-zero Gaussian noise. The population regression target E[y x^T] E[x x^T]^{-1} is A.",
+  "whitening": {
+    "enabled": true,
+    "eps": 1e-08,
+    "method": "empirical Sigma_hat^{-1/2} via eigendecomposition"
+  }
+}
